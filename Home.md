@@ -11,24 +11,30 @@ Es posible usar la API en cualquier script de Unity, pero para poder usar todas 
 
 ## Editar sistemas de comportamiento 
 
-Para editar un sistema de comportamiento primero tenemos que crear uno nuevo y asignarlo al script correspondiente, pulsando el botón "_Bind new System_".
-Al hacerlo se creará el sistema y aparecerá un botón "_Edit System_" que permitirá abrir el editor. También aparecerá otro botón para borrar el sistema del script.
+Hay dos formas de crear y editar sistemas de comportamiento
+
+- Asignarlo directamente a un script de tipo `VisualBehaviourRunner`, pulsando el botón "_Bind new System_" y después el botón "_Edit System_".
+- Crear un nuevo asset haciendo click derecho en los archivos del proyecto y después *Create > Behaviour API > BehaviourSystem*. Después, seleccionar el asset y pulsar "_Edit System_".
 
 ### Interfaz del editor
-![image](https://user-images.githubusercontent.com/61313542/218157272-e4134212-2d24-4a05-913c-bc5abd4914a5.png)
-1. Menú para seleccionar el grafo a editar.
-2. Cambia el grafo principal al grafo seleccionado actualmente.
-3. Crea un nuevo grafo del tipo seleccionado.
-4. Borra todos los nodos del grafo.
-5. Elimina el grafo actual.
-6. Genera un script con el código del sistema actual.
-7. Guarda la escena actual con los cambios aplicados al sistema.
-8. Inspector para editar las variables del nodo seleccionado.
-9. Inspector para editar variables del grafo / percepciones / percepciones push.
-10. Editor de grafos para crear nodos y conexiones.
+![ventana](https://user-images.githubusercontent.com/61313542/218259077-bff8d095-6e4d-48fb-b6ed-01a456437a55.png)
+
+> 1. Menú para seleccionar el grafo a editar.
+> 2. Ruta del sistema actual.
+> 3. Cambia el grafo principal al grafo seleccionado actualmente.
+> 4. Crea un nuevo grafo del tipo seleccionado.
+> 5. Borra todos los nodos del grafo.
+> 6. Elimina el grafo actual.
+> 7. Genera un script con el código del sistema actual.
+> 8. Guarda la escena/asset actual con los cambios aplicados al sistema.
+> 9. Inspector para editar las variables del nodo seleccionado.
+> 10. Cambia el inspector de la derecha entre grafo, percepciones pull y percepciones push.
+> 11. Inspector para editar las variables del grafo seleccionado.
+> 12. Inspector para crear y editar percepciones pull.
+> 13. Inspector para crear y editar percepciones push.
 
 ### Crear y editar nodos
-El primer paso es pulsar el botón (+) y seleccionar el tipo de grafo que queremos crear.
+El primer paso es pulsar el botón (+) en la barra de herramientas y seleccionar el tipo de grafo que queremos crear. Se añadirá un nuevo grafo de ese tipo al sistema.
 
 Para añadir nodos al grafo, se debe hacer click derecho en el editor de grafos y seleccionar la opción "_Create Node_". Aparecerá una ventana que permite buscar entre los tipos de nodo disponibles en el grafo actual. También puede abrirse directamente pulsando la tecla espacio.
 
